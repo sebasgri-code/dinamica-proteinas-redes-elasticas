@@ -1,0 +1,53 @@
+# Datos biológicos pesados y descargas locales (mantener en datos/ sin versionar)
+datos/*.pdb
+datos/*.cif
+datos/*.mmcif
+datos/*.ent
+datos/*.gz
+datos/*.zip
+datos/*.mat
+datos/*.npz
+datos/*.h5
+
+# MATLAB
+*.asv
+*.m~
+*.mex*
+*.autosave
+matlab_crash_dump.*
+
+# C / C++ / PETSc / SLEPc
+*.o
+*.obj
+*.out
+*.exe
+*.so
+*.dll
+*.dylib
+build/
+cmake-build-*/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# LaTeX (si la memoria se redacta en LaTeX)
+*.aux
+*.log
+*.bbl
+*.blg
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Sistema operativo / Editores
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.vscode/
+.idea/
