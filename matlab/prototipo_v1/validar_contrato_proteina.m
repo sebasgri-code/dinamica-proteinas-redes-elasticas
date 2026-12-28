@@ -1,6 +1,6 @@
 function validar_contrato_proteina(proteina)
     assert(isstruct(proteina), "El contrato debe ser un struct.");
-    campos = ["id_pdb", "origen", "archivo", "coords", "n_residuos", ...
+    campos = ["id_pdb", "archivo", "coords", "n_residuos", ...
         "chain_id", "res_seq", "res_name", "bfactor", "plddt"];
 
     for c = campos

@@ -3,11 +3,10 @@ function proteinas = obtener_adenilato_quinasa(~)
     
     carpeta = fullfile(pwd, "datos");
     codigos = ["4AKE", "1AKE"];
-    
+        
     for k = 1:numel(codigos)
         ruta_pdb = asegurar_pdb_local(codigos(k), carpeta);
         p = leer_pdb_ca(ruta_pdb);
-        p.origen = "demo";
     
         if k == 1
             proteinas = p;

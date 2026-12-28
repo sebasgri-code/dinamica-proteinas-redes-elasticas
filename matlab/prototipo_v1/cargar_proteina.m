@@ -8,9 +8,9 @@ function proteinas = cargar_proteina(cfg)
     modo = string(cfg.origen);
     
     switch modo
-        case "demo"
+        case "adenilato_quinasa"
             proteinas = obtener_adenilato_quinasa(cfg);
-        case "hpc"
+        case "VIH1"
             proteinas = obtener_VIH1(cfg);
         otherwise
             error("Origen no soportado: %s", modo);
